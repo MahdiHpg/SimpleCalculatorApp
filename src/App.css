@@ -1,0 +1,63 @@
+.container {
+  width: 310px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.cardBox {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 10px;
+  background-color: #1b1b1b;
+  box-shadow: 1px 1px 8px #464646;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.resultNums {
+  width: 100%;
+  height: 80px;
+  display: block;
+  text-align: left;
+  font-size: 45px;
+  font-weight: bold;
+  padding: 10px;
+  color: #fff;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.calcBtns {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 20%);
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.inputNum {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background-color: #1b1b1b;
+  border-radius: 8px;
+  text-align: center;
+  padding: 15px 5px;
+  color: #fff;
+  font-size: 20px;
+  border-width: 1px 1px 1px 0px;
+  cursor: pointer;
+}
+/* .inputNum:last-child {
+  grid-column: span 2;
+} */
+span.inputNum {
+  user-select: none;
+}
